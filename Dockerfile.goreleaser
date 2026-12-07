@@ -1,7 +1,7 @@
 # FlowGauge Dockerfile for GoReleaser
 # Uses pre-built binary from GoReleaser
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 # Labels
 LABEL org.opencontainers.image.title="FlowGauge"
