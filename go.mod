@@ -2,7 +2,7 @@ module github.com/lan-dot-party/flowgauge
 
 go 1.26.0
 
-toolchain go1.26.11
+toolchain go1.26.12
 
 require (
 	github.com/go-chi/chi/v5 v5.5.0
