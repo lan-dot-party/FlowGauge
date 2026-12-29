@@ -76,7 +76,7 @@ storage:
   sqlite:
     path: /var/lib/flowgauge/results.db
 
-api:
+webserver:
   enabled: true
   listen: 127.0.0.1:8080
 
@@ -150,6 +150,8 @@ Other emoji that read well for the ping: ⏱️, 📡, ⚡.
 > Discord update never fails the speedtest itself — results are still stored.
 
 ## 🎨 Web Dashboard
+
+![The dashboard: download, upload and latency of six connections, each with a chart](docs/images/dashboard.png)
 
 The integrated web dashboard offers:
 - **Real-time overview** of all connections with current measurements
